@@ -1,0 +1,89 @@
+body {}
+
+/*FLEX SKINS START*/
+/*970px is the min width that screen size must be for backgrounds to show*/
+
+@media only screen and (min-width: 970px) {
+
+    body.flex-skin-active,
+    body.flex-skin-docked {
+
+        /*Make body transparent*/
+        background-color: rgba(0, 0, 0, 0) !important;
+
+        /*Set content width to 1100px*/
+        #mnu-top,
+        div.top-extra-tlo,
+        nav.mnu-top-c,
+        div.mnu-top-img-back,
+        #mnu-inner,
+        #baner-inner2,
+        #baner-bottom,
+        div.baner-pod-hotami,
+        div.super-hot-2019-wings-c,
+        section.alc,
+        div#ccpa-cnt,
+        div.footer-sites,
+        div.footer-sites-c,
+        div.footer-top,
+        div.footer-main-c,
+        div.footer-main,
+        div.footer-bottom-c,
+        div.footer-bottom,
+        main.S016-c,
+        div.mnu-third,
+        main,
+        div.wide-hot-2021,
+        div.c-size,
+        div.cel2 {
+            max-width: 1100px !important;
+            margin: 0 auto !important;
+            background-color: white;
+        }
+
+        /* Ensure Leaderboard ad does not change position thus breaking layout */
+        #baner-inner {
+            position: unset !important;
+        }
+
+        section#lista,
+        section.u-list.u-list.u-list,
+        section.article-left {
+            width: 780px !important;
+        }
+
+        .gp-main16-hot .box h4 {
+            top: 317px !important;
+            width: 250px !important;
+        }
+
+        .gp-main16-hot .box {
+            width: 250px !important;
+        }
+
+        div.edi-top-frame {
+            transform: scaleX(0.83);
+            margin-left: -91px !important;
+        }
+
+        div.gr8 {
+            grid-template-columns: 193px 194px 248px 247px !important;
+        }
+    }
+}
+
+/*Screen sizes under 970 have no skin */
+@media only screen and (max-width: 969px) {
+
+    body.flex-skin-active,
+    body.flex-skin-docked {
+        /*Any tablet/mobile layouts that don't have skin*/
+    }
+}
+
+/*FLEX SKINS END*/
+
+/*Close button width removal so its visible*/
+#pw-oop-bottom_rail svg {
+    width: unset !important;
+}
